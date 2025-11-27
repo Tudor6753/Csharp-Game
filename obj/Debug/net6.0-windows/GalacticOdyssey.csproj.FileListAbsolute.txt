@@ -1,0 +1,4 @@
+E:\Proiecte VSC\Java Game\obj\Debug\net6.0-windows\GalacticOdyssey.GeneratedMSBuildEditorConfig.editorconfig
+E:\Proiecte VSC\Java Game\obj\Debug\net6.0-windows\GalacticOdyssey.AssemblyInfoInputs.cache
+E:\Proiecte VSC\Java Game\obj\Debug\net6.0-windows\GalacticOdyssey.AssemblyInfo.cs
+E:\Proiecte VSC\Java Game\obj\Debug\net6.0-windows\GalacticOdyssey.csproj.CoreCompileInputs.cache

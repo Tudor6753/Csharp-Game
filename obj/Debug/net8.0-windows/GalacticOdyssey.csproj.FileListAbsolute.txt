@@ -1,0 +1,14 @@
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.GeneratedMSBuildEditorConfig.editorconfig
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.AssemblyInfoInputs.cache
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.AssemblyInfo.cs
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.csproj.CoreCompileInputs.cache
+E:\Proiecte VSC\Java Game\bin\Debug\net8.0-windows\GalacticOdyssey.exe
+E:\Proiecte VSC\Java Game\bin\Debug\net8.0-windows\GalacticOdyssey.deps.json
+E:\Proiecte VSC\Java Game\bin\Debug\net8.0-windows\GalacticOdyssey.runtimeconfig.json
+E:\Proiecte VSC\Java Game\bin\Debug\net8.0-windows\GalacticOdyssey.dll
+E:\Proiecte VSC\Java Game\bin\Debug\net8.0-windows\GalacticOdyssey.pdb
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.dll
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\refint\GalacticOdyssey.dll
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.pdb
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\GalacticOdyssey.genruntimeconfig.cache
+E:\Proiecte VSC\Java Game\obj\Debug\net8.0-windows\ref\GalacticOdyssey.dll
